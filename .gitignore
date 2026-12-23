@@ -1,0 +1,17 @@
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.pfx
+*.p12
+*.sqlite*
+*.db
+*.log
+.vscode/
+.github/modernize/
+node_modules/
+dist/
+__pycache__/
+.venv/
+backend/media/
